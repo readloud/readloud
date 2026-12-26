@@ -32,7 +32,7 @@ Here are some ideas to get you started:
 ![Twitch Status](https://img.shields.io/twitch/status/readloud?style=social)
 ![Twitter Follow](https://img.shields.io/twitter/follow/anonymansz81?label=Follow)
 ![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg?url=https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=readloud)
-
+[![Powered by DartNode](https://dartnode.com/branding/DN-Open-Source-sm.png)](https://dartnode.com "Powered by DartNode - Free VPS for Open Source")
 </div>
 
 <div align="center">
